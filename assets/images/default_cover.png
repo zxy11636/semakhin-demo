@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#13161d"/>
+  <rect x="260" y="140" width="120" height="80" rx="8" fill="#1c2030"/>
+  <circle cx="295" cy="165" r="14" fill="#2e3447"/>
+  <polygon points="295,190 320,155 345,190" fill="#2e3447"/>
+  <rect x="270" y="195" width="100" height="8" rx="4" fill="#242838"/>
+  <text x="320" y="270" font-family="sans-serif" font-size="14" fill="#3a4060" text-anchor="middle">Нет обложки</text>
+</svg>
